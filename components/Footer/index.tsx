@@ -42,16 +42,16 @@ const Footer = () => {
               >
                 <a href="/" className="relative">
                   <Image
-                    width={180}
+                    width={220}
                     height={80}
-                    src="/images/logo/Fundacion_Corall _Family_Dominicana.png"
+                    src="/images/logo/Fundacion_NewLogo.png"
                     alt="Logo"
                     className="dark:hidden"
                   />
                   <Image
-                    width={180}
+                    width={220}
                     height={80}
-                    src="/images/logo/Fundacion_Corall _Family_Dominicana.png"
+                    src="/images/logo/Fundacion_NewLogo.png"
                     alt="Logo"
                     className="hidden dark:block"
                   />
@@ -83,7 +83,11 @@ const Footer = () => {
                     size={18}
                     className="mr-2 inline-block text-amber-600"
                   />
+<<<<<<< HEAD
                   fundacion@coralldominicana.org
+=======
+                  CorAllDominicana@gmail.com
+>>>>>>> 0cde4e73c5400a7c5fd00b19974f1efcaf1dbc46
                 </a>
                 <br />
                 {isContactPage && (
@@ -318,18 +322,18 @@ const Footer = () => {
             >
               <ul className="flex items-center gap-8">
                 <li>
-                  <a href="#" className="hover:text-amber-600">
-                    English
+                  <a href="/legal" className="hover:text-amber-600">
+                    Aviso Legal
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="hover:text-amber-600">
+                  <a href="/privacy" className="hover:text-amber-600">
                     Politicas de Privacidad
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="hover:text-amber-600">
-                    Soporte
+                  <a href="/cookies" className="hover:text-amber-600">
+                    Politicas de Cookies
                   </a>
                 </li>
               </ul>
@@ -353,7 +357,7 @@ const Footer = () => {
               viewport={{ once: true }}
               className="animate_top"
             >
-              <p>&copy; {new Date().getFullYear()} CorAll Family Dominicana</p>
+              <p>&copy; {new Date().getFullYear()} CorAll Dominicana. Todos los derechos reservados.</p>
             </motion.div>
 
             <motion.div
